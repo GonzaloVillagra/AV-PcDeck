@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+*.tmp
+logs/
+tools/platform-tools/
+
+# User data (created by /setup and the app)
+config/*
+!config/catalog.es.json
+!config/catalog.en.json

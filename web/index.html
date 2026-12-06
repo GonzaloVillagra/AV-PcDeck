@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#050505">
+  <title>AV PcDeck</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@300..700&family=Geist+Mono:wght@400..600&family=Press+Start+2P&display=swap">
+  <script>
+    // Theme before first paint (no flash). Cyberpunk is dark-only.
+    (function () {
+      var t = localStorage.getItem('theme') || 'glass', m = localStorage.getItem('mode') || 'dark';
+      document.documentElement.dataset.theme = t;
+      document.documentElement.dataset.mode = t === 'cyber' ? 'dark' : m;
+    })();
+  </script>
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css" id="ph-css">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <div id="desk-bg" class="desk-bg" aria-hidden="true"></div>
+  <header class="topbar island">
+    <span id="st-conn" class="chip"><span class="dot"></span><b>Offline</b></span>
+    <span id="st-obs" class="chip" hidden><i class="ph-light ph-broadcast"></i><b>OBS</b></span>
+    <button id="st-auto" class="chip" aria-label="Cambio automático de escritorio"><i class="ph-light ph-magic-wand"></i><b>Auto</b></button>
+    <span id="st-wake" class="chip icon-chip" aria-label="Pantalla siempre encendida"><i class="ph-light ph-sun"></i><b hidden>Pantalla</b></span>
+    <button id="btn-add" class="icon-btn add-btn" aria-label="Añadir al escritorio"><i class="ph-light ph-plus"></i></button>
+    <button id="btn-mode" class="icon-btn" aria-label="Cambiar claro / oscuro"><i class="ph-light ph-moon"></i></button>
+    <button id="btn-bars" class="icon-btn" aria-label="Ocultar barras"><i class="ph-light ph-corners-out"></i></button>
+    <button id="btn-menu" class="icon-btn" aria-label="Menú"><i class="ph-light ph-dots-nine"></i></button>
+  </header>
+  <div id="pager" class="pager" role="tablist" aria-label="Escritorios"></div>
+  <button id="bars-handle" class="bars-handle" aria-label="Mostrar barras"><span><i class="ph-light ph-caret-up"></i></span></button>
+
+  <main>
+    <section id="view-deck" class="view active" aria-label="Stream Deck">
+      <div class="view-head rv">
+        <div style="min-width:0"><span class="eyebrow" id="deck-eyebrow">Auto</span><h1 class="title" id="deck-title">General</h1></div>
+        <button id="btn-deck-edit" class="pill-btn on" hidden><b>Listo</b><span class="nub"><i class="ph-light ph-check"></i></span></button>
+      </div>
+      <div id="deck-grid" class="bento"></div>
+    </section>
+
+    <section id="view-apps" class="view" aria-label="Programas">
+      <div class="view-head rv">
+        <button class="icon-btn back" data-back aria-label="Volver al escritorio"><i class="ph-light ph-arrow-left"></i></button>
+        <div class="grow"><span class="eyebrow">Lanzador</span><h1 class="title">Progra<em>mas</em></h1></div>
+        <button id="btn-edit" class="pill-btn"><b>Editar</b><span class="nub"><i class="ph-light ph-pencil-simple"></i></span></button>
+      </div>
+      <div id="apps-grid" class="apps-grid"></div>
+    </section>
+
+    <section id="view-mixer" class="view" aria-label="Mezclador de audio">
+      <div class="view-head rv">
+        <button class="icon-btn back" data-back aria-label="Volver al escritorio"><i class="ph-light ph-arrow-left"></i></button>
+        <div class="grow"><span class="eyebrow">Windows · Audio</span><h1 class="title">Mez<em>clador</em></h1></div>
+      </div>
+      <div id="mix-view" class="mix-view rv" style="--i:1"></div>
+      <div class="shell console rv" style="--i:2"><div class="core console-core">
+        <div id="mixer-sessions" class="console-strips"></div>
+        <div id="mixer-master" class="console-master"></div>
+      </div></div>
+      <div class="section-label rv" style="--i:3">Salida</div>
+      <div class="shell devices rv" style="--i:5"><div id="mixer-devices" class="core"></div></div>
+    </section>
+
+    <section id="view-fps" class="view" aria-label="Vista Gaming FPS">
+      <div class="view-head rv">
+        <button class="icon-btn back" data-back aria-label="Volver al escritorio"><i class="ph-light ph-arrow-left"></i></button>
+        <div class="grow"><span class="eyebrow">Telemetría · 500 ms</span><h1 class="title">Ren<em>dimiento</em></h1></div>
+      </div>
+      <div class="bento">
+        <div class="shell fps-hero span-2 rv" style="--i:1"><div class="core">
+          <div class="fps-row">
+            <div id="fps-value" class="fps-num">--</div>
+            <div class="fps-unit"><b>FPS</b><span id="fps-ft">-- ms</span></div>
+          </div>
+          <div id="fps-app" class="fps-app">Esperando datos…</div>
+          <canvas id="fps-spark" class="spark"></canvas>
+        </div></div>
+        <div class="shell metric rv" style="--i:2"><div class="core">
+          <div class="metric-k"><i class="ph-light ph-cpu"></i>CPU</div>
+          <div id="t-cpu-temp" class="metric-v">--</div>
+        </div></div>
+        <div class="shell metric rv" style="--i:3"><div class="core">
+          <div class="metric-k"><i class="ph-light ph-thermometer"></i>GPU</div>
+          <div id="t-gpu-temp" class="metric-v">--</div>
+        </div></div>
+        <div class="shell bars span-2 rv" style="--i:4"><div class="core">
+          <div class="bar-row">CPU<div class="bar"><i id="b-cpu"></i></div><b id="v-cpu">--</b></div>
+          <div class="bar-row">GPU<div class="bar"><i id="b-gpu" class="amber"></i></div><b id="v-gpu">--</b></div>
+          <div class="bar-row">RAM<div class="bar"><i id="b-ram" class="violet"></i></div><b id="v-ram">--</b></div>
+        </div></div>
+      </div>
+      <div id="fps-foot" class="foot rv" style="--i:5"></div>
+    </section>
+  </main>
+
+  <nav class="nav island" aria-label="Escritorios">
+    <div id="nav-track" class="nav-track"><span class="nav-glow" id="nav-glow"></span></div>
+  </nav>
+
+  <div id="scrim" class="scrim"></div>
+  <div id="sheet" class="sheet" role="dialog" aria-modal="true"><div id="sheet-in" class="sheet-in"></div></div>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <input id="file-in" type="file" accept="image/*" hidden>
+
+  <!-- Plain scripts in this order share one global scope; boot.js starts the app. -->
+  <script src="/js/i18n.js"></script>
+  <script src="/js/core.js"></script>
+  <script src="/js/shell.js"></script>
+  <script src="/js/net.js"></script>
+  <script src="/js/deck.js"></script>
+  <script src="/js/widgets.js"></script>
+  <script src="/js/library.js"></script>
+  <script src="/js/deck-editors.js"></script>
+  <script src="/js/apps.js"></script>
+  <script src="/js/mixer.js"></script>
+  <script src="/js/telemetry.js"></script>
+  <script src="/js/device.js"></script>
+  <script src="/js/boot.js"></script>
+</body>
+</html>

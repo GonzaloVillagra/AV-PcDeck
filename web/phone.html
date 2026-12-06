@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AV PcDeck · Vista teléfono</title>
+  <link rel="icon" href="/icons/icon-192.png">
+  <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/light/style.css">
+  <style>
+    /* PC-only preview: the real app inside an iframe sized like a phone set up with the device wizard
+       (or a generic one), so media queries, fixed bars, sheets and grid rows behave as on the phone. */
+    :root { color-scheme: dark; font: 500 13px/1.3 system-ui, sans-serif; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; background: #0b0b0c; color: #d4d4d8; overflow: hidden; }
+    body { display: flex; flex-direction: column; }
+    .bar { flex: none; display: flex; align-items: center; gap: 8px; padding: 10px 14px; flex-wrap: wrap; }
+    .bar .t { font-weight: 600; color: #fafafa; margin-right: 6px; }
+    .grp { display: flex; background: #18181b; border-radius: 999px; padding: 3px; }
+    .grp button, .btn { border: 0; background: none; color: #a1a1aa; font: inherit; padding: 6px 12px; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+    .grp button[aria-pressed="true"] { background: #34d399; color: #04130c; }
+    .btn { background: #18181b; }
+    .grp button:hover:not([aria-pressed="true"]), .btn:hover { color: #fafafa; }
+    select { background: #18181b; color: #d4d4d8; border: 0; border-radius: 999px; padding: 7px 12px; font: inherit; }
+    .dim { color: #71717a; margin-left: auto; font-variant-numeric: tabular-nums; }
+    .stage { flex: 1; min-height: 0; position: relative; }
+    .phone {
+      position: relative; border-radius: 34px; padding: 10px; background: #1c1c1f;
+      box-shadow: 0 0 0 1px #2a2a2e, 0 30px 80px -20px rgb(0 0 0 / .8);
+      position: absolute; left: 50%; top: 50%; transform-origin: center;
+    }
+    .phone iframe { display: block; border: 0; border-radius: 24px; background: #050505; }
+  </style>
+</head>
+<body>
+  <div class="bar">
+    <span class="t">Vista teléfono</span>
+    <select id="dev" aria-label="Dispositivo"></select>
+    <div class="grp" id="g-mode" role="group" aria-label="Cómo se abre en el teléfono">
+      <button data-v="app" aria-pressed="true">App instalada</button>
+      <button data-v="chrome">En Chrome</button>
+    </div>
+    <div class="grp" id="g-rot" role="group" aria-label="Orientación">
+      <button data-v="v" aria-pressed="true"><i class="ph-light ph-device-mobile"></i>Vertical</button>
+      <button data-v="h"><i class="ph-light ph-device-mobile-camera" style="transform:rotate(90deg)"></i>Horizontal</button>
+    </div>
+    <button class="btn" id="b-reload"><i class="ph-light ph-arrow-clockwise"></i>Recargar</button>
+    <a class="btn" href="/" style="text-decoration:none"><i class="ph-light ph-monitor"></i>Vista normal</a>
+    <span class="dim" id="size"></span>
+  </div>
+  <div class="stage" id="stage">
+    <div class="phone" id="phone"><iframe id="f" src="/" title="AV PcDeck en el teléfono"></iframe></div>
+  </div>
+  <script src="/js/i18n.js"></script>
+  <script>
+    // Sizes in CSS px (portrait). Devices come from the phones that ran the setup wizard.
+    // In Chrome (not installed), the address bar and Android bars take about 140 px.
+    const CHROME_BARS = 140;
+    const GENERIC = { id: 'generic', name: 'Teléfono genérico', width: 412, height: 915 };
+    let devices = [GENERIC];
+    const st = Object.assign({ mode: 'app', rot: 'v', dev: 'generic' }, JSON.parse(localStorage.getItem('phonePreview') || '{}'));
+    const sel = document.getElementById('dev');
+    const f = document.getElementById('f'), phone = document.getElementById('phone'), stage = document.getElementById('stage');
+
+    function layout() {
+      const d = devices.find((x) => x.id === st.dev) || GENERIC;
+      let [w, h] = [d.width, d.height - (st.mode === 'chrome' ? CHROME_BARS : 0)];
+      if (st.rot === 'h') [w, h] = [h, w];
+      f.style.width = w + 'px'; f.style.height = h + 'px';
+      const pad = 20, r = stage.getBoundingClientRect();
+      const s = Math.min(1, (r.width - 32) / (w + pad), (r.height - 28) / (h + pad));
+      phone.style.transform = `translate(-50%, -50%) scale(${s})`;
+      document.getElementById('size').textContent = `${w} × ${h}` + (s < 1 ? ` · ${Math.round(s * 100)} %` : '');
+      for (const [id, key] of [['g-mode', 'mode'], ['g-rot', 'rot']])
+        document.querySelectorAll(`#${id} button`).forEach((b) => b.setAttribute('aria-pressed', b.dataset.v === st[key]));
+      localStorage.setItem('phonePreview', JSON.stringify(st));
+    }
+    for (const [id, key] of [['g-mode', 'mode'], ['g-rot', 'rot']])
+      document.getElementById(id).addEventListener('click', (e) => {
+        const b = e.target.closest('button'); if (!b) return;
+        st[key] = b.dataset.v; layout();
+      });
+    document.getElementById('b-reload').addEventListener('click', () => f.contentWindow.location.reload());
+    addEventListener('resize', layout);
+    sel.addEventListener('change', () => { st.dev = sel.value; layout(); });
+    function paintDevices() {
+      sel.replaceChildren(...devices.map((d) => new Option(`${d.name || d.kind} · ${d.width}×${d.height}`, d.id, false, d.id === st.dev)));
+    }
+    fetch('/api/devices', { cache: 'no-store', headers: { 'X-Lang': LANG } }).then((r) => r.json())
+      .then((r) => { devices = [GENERIC, ...(r.devices || []).reverse()]; paintDevices(); layout(); }).catch(() => {});
+    paintDevices();
+    layout();
+  </script>
+</body>
+</html>

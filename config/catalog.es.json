@@ -1,0 +1,2176 @@
+{
+ "groups": [
+  {
+   "id": "general",
+   "name": "Windows",
+   "icon": "ph:windows-logo",
+   "color": "#34d399",
+   "match": [],
+   "buttons": [
+    {
+     "id": "general.0",
+     "label": "Música",
+     "hint": "Play / pausa",
+     "icon": "ph:play-pause",
+     "action": {
+      "type": "media",
+      "key": "play_pause"
+     }
+    },
+    {
+     "id": "general.1",
+     "label": "Anterior",
+     "hint": "Pista",
+     "icon": "ph:skip-back",
+     "action": {
+      "type": "media",
+      "key": "prev"
+     }
+    },
+    {
+     "id": "general.2",
+     "label": "Siguiente",
+     "hint": "Pista",
+     "icon": "ph:skip-forward",
+     "action": {
+      "type": "media",
+      "key": "next"
+     }
+    },
+    {
+     "id": "general.3",
+     "label": "Subir volumen",
+     "hint": "Multimedia",
+     "icon": "ph:speaker-simple-high",
+     "action": {
+      "type": "media",
+      "key": "vol_up"
+     }
+    },
+    {
+     "id": "general.4",
+     "label": "Bajar volumen",
+     "hint": "Multimedia",
+     "icon": "ph:speaker-simple-low",
+     "action": {
+      "type": "media",
+      "key": "vol_down"
+     }
+    },
+    {
+     "id": "general.5",
+     "label": "Cambiar salida",
+     "hint": "Audio",
+     "icon": "ph:headphones",
+     "action": {
+      "type": "audio",
+      "op": "output_cycle"
+     }
+    },
+    {
+     "id": "general.6",
+     "label": "Mute mic",
+     "hint": "Micrófono",
+     "icon": "ph:microphone-slash",
+     "action": {
+      "type": "audio",
+      "op": "mic_mute_toggle"
+     }
+    },
+    {
+     "id": "general.7",
+     "label": "Silenciar PC",
+     "hint": "Volumen general",
+     "icon": "ph:speaker-simple-x",
+     "action": {
+      "type": "audio",
+      "op": "master_mute_toggle"
+     }
+    },
+    {
+     "id": "general.8",
+     "label": "Dictado",
+     "hint": "Win+H",
+     "icon": "ph:microphone",
+     "action": {
+      "type": "keys",
+      "keys": "win+h"
+     }
+    },
+    {
+     "id": "general.9",
+     "label": "Recorte",
+     "hint": "Win+Shift+S",
+     "icon": "ph:selection",
+     "action": {
+      "type": "keys",
+      "keys": "win+shift+s"
+     }
+    },
+    {
+     "id": "general.10",
+     "label": "Captura completa",
+     "hint": "Impr Pant",
+     "icon": "ph:camera",
+     "action": {
+      "type": "keys",
+      "keys": "printscreen"
+     }
+    },
+    {
+     "id": "general.11",
+     "label": "Portapapeles",
+     "hint": "Win+V",
+     "icon": "ph:clipboard-text",
+     "action": {
+      "type": "keys",
+      "keys": "win+v"
+     }
+    },
+    {
+     "id": "general.12",
+     "label": "Emojis",
+     "hint": "Win+.",
+     "icon": "ph:smiley",
+     "action": {
+      "type": "keys",
+      "keys": "win+."
+     }
+    },
+    {
+     "id": "general.13",
+     "label": "Escritorio",
+     "hint": "Win+D",
+     "icon": "ph:desktop",
+     "action": {
+      "type": "keys",
+      "keys": "win+d"
+     }
+    },
+    {
+     "id": "general.14",
+     "label": "Cambiar ventana",
+     "hint": "Alt+Tab",
+     "icon": "ph:cards",
+     "action": {
+      "type": "keys",
+      "keys": "alt+tab"
+     }
+    },
+    {
+     "id": "general.15",
+     "label": "Cerrar ventana",
+     "hint": "Alt+F4",
+     "icon": "ph:x-square",
+     "action": {
+      "type": "keys",
+      "keys": "alt+f4"
+     }
+    },
+    {
+     "id": "general.16",
+     "label": "Maximizar",
+     "hint": "Win+↑",
+     "icon": "ph:arrows-out-simple",
+     "action": {
+      "type": "keys",
+      "keys": "win+up"
+     }
+    },
+    {
+     "id": "general.17",
+     "label": "Minimizar",
+     "hint": "Win+↓",
+     "icon": "ph:arrows-in-simple",
+     "action": {
+      "type": "keys",
+      "keys": "win+down"
+     }
+    },
+    {
+     "id": "general.18",
+     "label": "Ventana a la izquierda",
+     "hint": "Win+←",
+     "icon": "ph:align-left",
+     "action": {
+      "type": "keys",
+      "keys": "win+left"
+     }
+    },
+    {
+     "id": "general.19",
+     "label": "Ventana a la derecha",
+     "hint": "Win+→",
+     "icon": "ph:align-right",
+     "action": {
+      "type": "keys",
+      "keys": "win+right"
+     }
+    },
+    {
+     "id": "general.20",
+     "label": "Escritorio virtual siguiente",
+     "hint": "Win+Ctrl+→",
+     "icon": "ph:caret-double-right",
+     "action": {
+      "type": "keys",
+      "keys": "win+ctrl+right"
+     }
+    },
+    {
+     "id": "general.21",
+     "label": "Escritorio virtual anterior",
+     "hint": "Win+Ctrl+←",
+     "icon": "ph:caret-double-left",
+     "action": {
+      "type": "keys",
+      "keys": "win+ctrl+left"
+     }
+    },
+    {
+     "id": "general.22",
+     "label": "Explorador",
+     "hint": "Win+E",
+     "icon": "ph:folder-open",
+     "action": {
+      "type": "keys",
+      "keys": "win+e"
+     }
+    },
+    {
+     "id": "general.23",
+     "label": "Administrador de tareas",
+     "hint": "Ctrl+Shift+Esc",
+     "icon": "ph:list-checks",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+esc"
+     }
+    },
+    {
+     "id": "general.24",
+     "label": "Configuración",
+     "hint": "Win+I",
+     "icon": "ph:gear-six",
+     "action": {
+      "type": "keys",
+      "keys": "win+i"
+     }
+    },
+    {
+     "id": "general.25",
+     "label": "Game Bar",
+     "hint": "Win+G",
+     "icon": "ph:game-controller",
+     "action": {
+      "type": "keys",
+      "keys": "win+g"
+     }
+    },
+    {
+     "id": "general.26",
+     "label": "Grabar pantalla",
+     "hint": "Win+Alt+R · Game Bar",
+     "icon": "ph:record",
+     "action": {
+      "type": "keys",
+      "keys": "win+alt+r"
+     }
+    },
+    {
+     "id": "general.27",
+     "label": "Bloquear PC",
+     "hint": "Win+L",
+     "icon": "ph:lock-simple",
+     "action": {
+      "type": "keys",
+      "keys": "win+l"
+     }
+    },
+    {
+     "id": "general.28",
+     "label": "Copiar",
+     "hint": "Ctrl+C",
+     "icon": "ph:copy",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+c"
+     }
+    },
+    {
+     "id": "general.29",
+     "label": "Pegar",
+     "hint": "Ctrl+V",
+     "icon": "ph:clipboard",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+v"
+     }
+    },
+    {
+     "id": "general.30",
+     "label": "Deshacer",
+     "hint": "Ctrl+Z",
+     "icon": "ph:arrow-counter-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+z"
+     },
+     "color": "#a8a29e"
+    }
+   ]
+  },
+  {
+   "id": "ableton",
+   "name": "Ableton",
+   "icon": "ph:waveform",
+   "color": "#fbbf24",
+   "match": [
+    "ableton live*.exe"
+   ],
+   "buttons": [
+    {
+     "id": "ableton.0",
+     "label": "Play / Stop",
+     "hint": "Espacio",
+     "icon": "ph:play-pause",
+     "action": {
+      "type": "keys",
+      "keys": "space"
+     }
+    },
+    {
+     "id": "ableton.1",
+     "label": "Continuar",
+     "hint": "Shift+Espacio",
+     "icon": "ph:play",
+     "action": {
+      "type": "keys",
+      "keys": "shift+space"
+     }
+    },
+    {
+     "id": "ableton.2",
+     "label": "Grabar",
+     "hint": "F9 · Arrangement",
+     "icon": "ph:record",
+     "action": {
+      "type": "keys",
+      "keys": "f9"
+     },
+     "color": "#fb7185"
+    },
+    {
+     "id": "ableton.3",
+     "label": "Capture MIDI",
+     "hint": "Ctrl+Shift+C",
+     "icon": "ph:piano-keys",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+c"
+     }
+    },
+    {
+     "id": "ableton.4",
+     "label": "Session / Arrangement",
+     "hint": "Tab",
+     "icon": "ph:columns",
+     "action": {
+      "type": "keys",
+      "keys": "tab"
+     }
+    },
+    {
+     "id": "ableton.5",
+     "label": "Clip / Dispositivos",
+     "hint": "Shift+Tab",
+     "icon": "ph:rows",
+     "action": {
+      "type": "keys",
+      "keys": "shift+tab"
+     }
+    },
+    {
+     "id": "ableton.6",
+     "label": "Mostrar mixer",
+     "hint": "Ctrl+Alt+M",
+     "icon": "ph:faders",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+alt+m"
+     }
+    },
+    {
+     "id": "ableton.7",
+     "label": "Mostrar browser",
+     "hint": "Ctrl+Alt+B",
+     "icon": "ph:sidebar-simple",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+alt+b"
+     }
+    },
+    {
+     "id": "ableton.8",
+     "label": "Seguir reproducción",
+     "hint": "Ctrl+Shift+F",
+     "icon": "ph:arrow-line-right",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+f"
+     }
+    },
+    {
+     "id": "ableton.9",
+     "label": "Loop selección",
+     "hint": "Ctrl+L",
+     "icon": "ph:repeat",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+l"
+     }
+    },
+    {
+     "id": "ableton.10",
+     "label": "Pista MIDI",
+     "hint": "Ctrl+Shift+T",
+     "icon": "ph:plus-circle",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+t"
+     }
+    },
+    {
+     "id": "ableton.11",
+     "label": "Pista de audio",
+     "hint": "Ctrl+T",
+     "icon": "ph:plus-circle",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+t"
+     }
+    },
+    {
+     "id": "ableton.12",
+     "label": "Pista de retorno",
+     "hint": "Ctrl+Alt+T",
+     "icon": "ph:arrow-bend-down-right",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+alt+t"
+     }
+    },
+    {
+     "id": "ableton.13",
+     "label": "Clip MIDI vacío",
+     "hint": "Ctrl+Shift+M",
+     "icon": "ph:music-notes-plus",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+m"
+     }
+    },
+    {
+     "id": "ableton.14",
+     "label": "Insertar escena",
+     "hint": "Ctrl+I",
+     "icon": "ph:list-plus",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+i"
+     }
+    },
+    {
+     "id": "ableton.15",
+     "label": "Agrupar pistas",
+     "hint": "Ctrl+G",
+     "icon": "ph:folders",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+g"
+     }
+    },
+    {
+     "id": "ableton.16",
+     "label": "Duplicar",
+     "hint": "Ctrl+D",
+     "icon": "ph:copy",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+d"
+     }
+    },
+    {
+     "id": "ableton.17",
+     "label": "Dividir clip",
+     "hint": "Ctrl+E",
+     "icon": "ph:scissors",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+e"
+     }
+    },
+    {
+     "id": "ableton.18",
+     "label": "Consolidar",
+     "hint": "Ctrl+J",
+     "icon": "ph:stack",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+j"
+     }
+    },
+    {
+     "id": "ableton.19",
+     "label": "Cuantizar",
+     "hint": "Ctrl+U",
+     "icon": "ph:grid-four",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+u"
+     }
+    },
+    {
+     "id": "ableton.20",
+     "label": "Renombrar",
+     "hint": "Ctrl+R",
+     "icon": "ph:textbox",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+r"
+     }
+    },
+    {
+     "id": "ableton.21",
+     "label": "Modo dibujo",
+     "hint": "B",
+     "icon": "ph:pencil-simple",
+     "action": {
+      "type": "keys",
+      "keys": "b"
+     }
+    },
+    {
+     "id": "ableton.22",
+     "label": "Modo automatización",
+     "hint": "A",
+     "icon": "ph:chart-line",
+     "action": {
+      "type": "keys",
+      "keys": "a"
+     }
+    },
+    {
+     "id": "ableton.23",
+     "label": "Zoom a selección",
+     "hint": "Z",
+     "icon": "ph:magnifying-glass-plus",
+     "action": {
+      "type": "keys",
+      "keys": "z"
+     }
+    },
+    {
+     "id": "ableton.24",
+     "label": "Deshacer zoom",
+     "hint": "X",
+     "icon": "ph:magnifying-glass-minus",
+     "action": {
+      "type": "keys",
+      "keys": "x"
+     }
+    },
+    {
+     "id": "ableton.25",
+     "label": "Exportar audio",
+     "hint": "Ctrl+Shift+R",
+     "icon": "ph:export",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+r"
+     }
+    },
+    {
+     "id": "ableton.26",
+     "label": "Deshacer",
+     "hint": "Ctrl+Z",
+     "icon": "ph:arrow-counter-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+z"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "ableton.27",
+     "label": "Rehacer",
+     "hint": "Ctrl+Y",
+     "icon": "ph:arrow-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+y"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "ableton.28",
+     "label": "Guardar",
+     "hint": "Ctrl+S",
+     "icon": "ph:floppy-disk",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+s"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "ableton.29",
+     "label": "Guardar como",
+     "hint": "Ctrl+Shift+S",
+     "icon": "ph:floppy-disk-back",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+s"
+     }
+    },
+    {
+     "id": "ableton.30",
+     "label": "Preferencias",
+     "hint": "Ctrl+,",
+     "icon": "ph:gear-six",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+,"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cubase",
+   "name": "Cubase",
+   "icon": "ph:sliders",
+   "color": "#f472b6",
+   "match": [
+    "cubase*.exe"
+   ],
+   "buttons": [
+    {
+     "id": "cubase.0",
+     "label": "Play / Stop",
+     "hint": "Espacio",
+     "icon": "ph:play-pause",
+     "action": {
+      "type": "keys",
+      "keys": "space"
+     }
+    },
+    {
+     "id": "cubase.1",
+     "label": "Stop",
+     "hint": "Num 0",
+     "icon": "ph:stop",
+     "action": {
+      "type": "keys",
+      "keys": "numpad0"
+     }
+    },
+    {
+     "id": "cubase.2",
+     "label": "Grabar",
+     "hint": "Num *",
+     "icon": "ph:record",
+     "action": {
+      "type": "keys",
+      "keys": "multiply"
+     },
+     "color": "#fb7185"
+    },
+    {
+     "id": "cubase.3",
+     "label": "Al inicio",
+     "hint": "Num .",
+     "icon": "ph:skip-back",
+     "action": {
+      "type": "keys",
+      "keys": "decimal"
+     }
+    },
+    {
+     "id": "cubase.4",
+     "label": "Adelantar",
+     "hint": "Num +",
+     "icon": "ph:fast-forward",
+     "action": {
+      "type": "keys",
+      "keys": "add"
+     }
+    },
+    {
+     "id": "cubase.5",
+     "label": "Retroceder",
+     "hint": "Num −",
+     "icon": "ph:rewind",
+     "action": {
+      "type": "keys",
+      "keys": "subtract"
+     }
+    },
+    {
+     "id": "cubase.6",
+     "label": "Ciclo",
+     "hint": "Num /",
+     "icon": "ph:repeat",
+     "action": {
+      "type": "keys",
+      "keys": "divide"
+     }
+    },
+    {
+     "id": "cubase.7",
+     "label": "Metrónomo",
+     "hint": "C",
+     "icon": "ph:metronome",
+     "action": {
+      "type": "keys",
+      "keys": "c"
+     }
+    },
+    {
+     "id": "cubase.8",
+     "label": "Punch in",
+     "hint": "I",
+     "icon": "ph:sign-in",
+     "action": {
+      "type": "keys",
+      "keys": "i"
+     }
+    },
+    {
+     "id": "cubase.9",
+     "label": "Punch out",
+     "hint": "O",
+     "icon": "ph:sign-out",
+     "action": {
+      "type": "keys",
+      "keys": "o"
+     }
+    },
+    {
+     "id": "cubase.10",
+     "label": "Locators a selección",
+     "hint": "P",
+     "icon": "ph:brackets-square",
+     "action": {
+      "type": "keys",
+      "keys": "p"
+     }
+    },
+    {
+     "id": "cubase.11",
+     "label": "Insertar marcador",
+     "hint": "Insert",
+     "icon": "ph:map-pin",
+     "action": {
+      "type": "keys",
+      "keys": "insert"
+     }
+    },
+    {
+     "id": "cubase.12",
+     "label": "MixConsole",
+     "hint": "F3",
+     "icon": "ph:faders",
+     "action": {
+      "type": "keys",
+      "keys": "f3"
+     }
+    },
+    {
+     "id": "cubase.13",
+     "label": "Instrumentos VST",
+     "hint": "F11",
+     "icon": "ph:piano-keys",
+     "action": {
+      "type": "keys",
+      "keys": "f11"
+     }
+    },
+    {
+     "id": "cubase.14",
+     "label": "MediaBay",
+     "hint": "F5",
+     "icon": "ph:books",
+     "action": {
+      "type": "keys",
+      "keys": "f5"
+     }
+    },
+    {
+     "id": "cubase.15",
+     "label": "Pool",
+     "hint": "Ctrl+P",
+     "icon": "ph:archive",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+p"
+     }
+    },
+    {
+     "id": "cubase.16",
+     "label": "Abrir editor",
+     "hint": "Ctrl+E",
+     "icon": "ph:note-pencil",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+e"
+     }
+    },
+    {
+     "id": "cubase.17",
+     "label": "Snap",
+     "hint": "J",
+     "icon": "ph:magnet",
+     "action": {
+      "type": "keys",
+      "keys": "j"
+     }
+    },
+    {
+     "id": "cubase.18",
+     "label": "Zoom total",
+     "hint": "Shift+F",
+     "icon": "ph:arrows-out-line-horizontal",
+     "action": {
+      "type": "keys",
+      "keys": "shift+f"
+     }
+    },
+    {
+     "id": "cubase.19",
+     "label": "Herramienta selección",
+     "hint": "1",
+     "icon": "ph:cursor",
+     "action": {
+      "type": "keys",
+      "keys": "1"
+     }
+    },
+    {
+     "id": "cubase.20",
+     "label": "Herramienta rango",
+     "hint": "2",
+     "icon": "ph:selection",
+     "action": {
+      "type": "keys",
+      "keys": "2"
+     }
+    },
+    {
+     "id": "cubase.21",
+     "label": "Herramienta cortar",
+     "hint": "3",
+     "icon": "ph:scissors",
+     "action": {
+      "type": "keys",
+      "keys": "3"
+     }
+    },
+    {
+     "id": "cubase.22",
+     "label": "Herramienta pegamento",
+     "hint": "4",
+     "icon": "ph:link-simple",
+     "action": {
+      "type": "keys",
+      "keys": "4"
+     }
+    },
+    {
+     "id": "cubase.23",
+     "label": "Herramienta borrar",
+     "hint": "5",
+     "icon": "ph:eraser",
+     "action": {
+      "type": "keys",
+      "keys": "5"
+     }
+    },
+    {
+     "id": "cubase.24",
+     "label": "Herramienta dibujar",
+     "hint": "8",
+     "icon": "ph:pencil-simple",
+     "action": {
+      "type": "keys",
+      "keys": "8"
+     }
+    },
+    {
+     "id": "cubase.25",
+     "label": "Dividir en cursor",
+     "hint": "Alt+X",
+     "icon": "ph:scissors",
+     "action": {
+      "type": "keys",
+      "keys": "alt+x"
+     }
+    },
+    {
+     "id": "cubase.26",
+     "label": "Duplicar",
+     "hint": "Ctrl+D",
+     "icon": "ph:copy",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+d"
+     }
+    },
+    {
+     "id": "cubase.27",
+     "label": "Repetir",
+     "hint": "Ctrl+K",
+     "icon": "ph:copy-simple",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+k"
+     }
+    },
+    {
+     "id": "cubase.28",
+     "label": "Deshacer",
+     "hint": "Ctrl+Z",
+     "icon": "ph:arrow-counter-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+z"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "cubase.29",
+     "label": "Rehacer",
+     "hint": "Ctrl+Shift+Z",
+     "icon": "ph:arrow-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+z"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "cubase.30",
+     "label": "Guardar",
+     "hint": "Ctrl+S",
+     "icon": "ph:floppy-disk",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+s"
+     },
+     "color": "#a8a29e"
+    }
+   ]
+  },
+  {
+   "id": "word",
+   "name": "Word",
+   "icon": "ph:file-doc",
+   "color": "#60a5fa",
+   "match": [
+    "winword.exe"
+   ],
+   "buttons": [
+    {
+     "id": "word.0",
+     "label": "Guardar",
+     "hint": "Ctrl+G",
+     "icon": "ph:floppy-disk",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+g"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "word.1",
+     "label": "Guardar como",
+     "hint": "F12",
+     "icon": "ph:floppy-disk-back",
+     "action": {
+      "type": "keys",
+      "keys": "f12"
+     }
+    },
+    {
+     "id": "word.2",
+     "label": "Nuevo documento",
+     "hint": "Ctrl+U",
+     "icon": "ph:file-plus",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+u"
+     }
+    },
+    {
+     "id": "word.3",
+     "label": "Abrir",
+     "hint": "Ctrl+A",
+     "icon": "ph:folder-open",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+a"
+     }
+    },
+    {
+     "id": "word.4",
+     "label": "Imprimir",
+     "hint": "Ctrl+P",
+     "icon": "ph:printer",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+p"
+     }
+    },
+    {
+     "id": "word.5",
+     "label": "Negrita",
+     "hint": "Ctrl+N",
+     "icon": "ph:text-b",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+n"
+     }
+    },
+    {
+     "id": "word.6",
+     "label": "Cursiva",
+     "hint": "Ctrl+K",
+     "icon": "ph:text-italic",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+k"
+     }
+    },
+    {
+     "id": "word.7",
+     "label": "Subrayado",
+     "hint": "Ctrl+S",
+     "icon": "ph:text-underline",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+s"
+     }
+    },
+    {
+     "id": "word.8",
+     "label": "Alinear izquierda",
+     "hint": "Ctrl+Q",
+     "icon": "ph:text-align-left",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+q"
+     }
+    },
+    {
+     "id": "word.9",
+     "label": "Centrar",
+     "hint": "Ctrl+T",
+     "icon": "ph:text-align-center",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+t"
+     }
+    },
+    {
+     "id": "word.10",
+     "label": "Alinear derecha",
+     "hint": "Ctrl+D",
+     "icon": "ph:text-align-right",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+d"
+     }
+    },
+    {
+     "id": "word.11",
+     "label": "Justificar",
+     "hint": "Ctrl+J",
+     "icon": "ph:text-align-justify",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+j"
+     }
+    },
+    {
+     "id": "word.12",
+     "label": "Título 1",
+     "hint": "Ctrl+Alt+1",
+     "icon": "ph:text-h-one",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+alt+1"
+     }
+    },
+    {
+     "id": "word.13",
+     "label": "Título 2",
+     "hint": "Ctrl+Alt+2",
+     "icon": "ph:text-h-two",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+alt+2"
+     }
+    },
+    {
+     "id": "word.14",
+     "label": "Título 3",
+     "hint": "Ctrl+Alt+3",
+     "icon": "ph:text-h-three",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+alt+3"
+     }
+    },
+    {
+     "id": "word.15",
+     "label": "Viñetas",
+     "hint": "Ctrl+Shift+L",
+     "icon": "ph:list-bullets",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+l"
+     }
+    },
+    {
+     "id": "word.16",
+     "label": "Copiar formato",
+     "hint": "Ctrl+Shift+C",
+     "icon": "ph:paint-brush",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+c"
+     }
+    },
+    {
+     "id": "word.17",
+     "label": "Pegar formato",
+     "hint": "Ctrl+Shift+V",
+     "icon": "ph:paint-roller",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+v"
+     }
+    },
+    {
+     "id": "word.18",
+     "label": "Buscar",
+     "hint": "Ctrl+B",
+     "icon": "ph:magnifying-glass",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+b"
+     }
+    },
+    {
+     "id": "word.19",
+     "label": "Reemplazar",
+     "hint": "Ctrl+L",
+     "icon": "ph:swap",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+l"
+     }
+    },
+    {
+     "id": "word.20",
+     "label": "Ir a",
+     "hint": "Ctrl+I",
+     "icon": "ph:arrow-square-in",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+i"
+     }
+    },
+    {
+     "id": "word.21",
+     "label": "Seleccionar todo",
+     "hint": "Ctrl+E",
+     "icon": "ph:selection-all",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+e"
+     }
+    },
+    {
+     "id": "word.22",
+     "label": "Salto de página",
+     "hint": "Ctrl+Enter",
+     "icon": "ph:file-plus",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+enter"
+     }
+    },
+    {
+     "id": "word.23",
+     "label": "Ortografía",
+     "hint": "F7",
+     "icon": "ph:text-aa",
+     "action": {
+      "type": "keys",
+      "keys": "f7"
+     }
+    },
+    {
+     "id": "word.24",
+     "label": "Control de cambios",
+     "hint": "Ctrl+Shift+E",
+     "icon": "ph:git-diff",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+e"
+     }
+    },
+    {
+     "id": "word.25",
+     "label": "Dictado",
+     "hint": "Win+H",
+     "icon": "ph:microphone",
+     "action": {
+      "type": "keys",
+      "keys": "win+h"
+     }
+    },
+    {
+     "id": "word.26",
+     "label": "Deshacer",
+     "hint": "Ctrl+Z",
+     "icon": "ph:arrow-counter-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+z"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "word.27",
+     "label": "Rehacer",
+     "hint": "Ctrl+Y",
+     "icon": "ph:arrow-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+y"
+     },
+     "color": "#a8a29e"
+    }
+   ]
+  },
+  {
+   "id": "excel",
+   "name": "Excel",
+   "icon": "ph:file-xls",
+   "color": "#34d399",
+   "match": [
+    "excel.exe"
+   ],
+   "buttons": [
+    {
+     "id": "excel.0",
+     "label": "Guardar",
+     "hint": "Ctrl+G",
+     "icon": "ph:floppy-disk",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+g"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "excel.1",
+     "label": "Guardar como",
+     "hint": "F12",
+     "icon": "ph:floppy-disk-back",
+     "action": {
+      "type": "keys",
+      "keys": "f12"
+     }
+    },
+    {
+     "id": "excel.2",
+     "label": "Editar celda",
+     "hint": "F2",
+     "icon": "ph:pencil-simple-line",
+     "action": {
+      "type": "keys",
+      "keys": "f2"
+     }
+    },
+    {
+     "id": "excel.3",
+     "label": "Formato de celdas",
+     "hint": "Ctrl+1",
+     "icon": "ph:paint-bucket",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+1"
+     }
+    },
+    {
+     "id": "excel.4",
+     "label": "Autosuma",
+     "hint": "Alt+=",
+     "icon": "ph:sigma",
+     "action": {
+      "type": "keys",
+      "keys": "alt+shift+0"
+     }
+    },
+    {
+     "id": "excel.5",
+     "label": "Filtro",
+     "hint": "Ctrl+Shift+L",
+     "icon": "ph:funnel",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+l"
+     }
+    },
+    {
+     "id": "excel.6",
+     "label": "Insertar gráfico",
+     "hint": "Alt+F1",
+     "icon": "ph:chart-bar",
+     "action": {
+      "type": "keys",
+      "keys": "alt+f1"
+     }
+    },
+    {
+     "id": "excel.7",
+     "label": "Formato moneda",
+     "hint": "Ctrl+Shift+$",
+     "icon": "ph:currency-dollar",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+4"
+     }
+    },
+    {
+     "id": "excel.8",
+     "label": "Formato porcentaje",
+     "hint": "Ctrl+Shift+%",
+     "icon": "ph:percent",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+5"
+     }
+    },
+    {
+     "id": "excel.9",
+     "label": "Rellenar abajo",
+     "hint": "Ctrl+J",
+     "icon": "ph:arrow-fat-down",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+j"
+     }
+    },
+    {
+     "id": "excel.10",
+     "label": "Rellenar a la derecha",
+     "hint": "Ctrl+D",
+     "icon": "ph:arrow-fat-right",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+d"
+     }
+    },
+    {
+     "id": "excel.11",
+     "label": "Negrita",
+     "hint": "Ctrl+N",
+     "icon": "ph:text-b",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+n"
+     }
+    },
+    {
+     "id": "excel.12",
+     "label": "Cursiva",
+     "hint": "Ctrl+K",
+     "icon": "ph:text-italic",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+k"
+     }
+    },
+    {
+     "id": "excel.13",
+     "label": "Subrayado",
+     "hint": "Ctrl+S",
+     "icon": "ph:text-underline",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+s"
+     }
+    },
+    {
+     "id": "excel.14",
+     "label": "Buscar",
+     "hint": "Ctrl+B",
+     "icon": "ph:magnifying-glass",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+b"
+     }
+    },
+    {
+     "id": "excel.15",
+     "label": "Reemplazar",
+     "hint": "Ctrl+L",
+     "icon": "ph:swap",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+l"
+     }
+    },
+    {
+     "id": "excel.16",
+     "label": "Insertar celdas",
+     "hint": "Ctrl + (+)",
+     "icon": "ph:rows-plus-bottom",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+add"
+     }
+    },
+    {
+     "id": "excel.17",
+     "label": "Eliminar celdas",
+     "hint": "Ctrl + (−)",
+     "icon": "ph:minus-square",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+subtract"
+     }
+    },
+    {
+     "id": "excel.18",
+     "label": "Seleccionar columna",
+     "hint": "Ctrl+Espacio",
+     "icon": "ph:columns",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+space"
+     }
+    },
+    {
+     "id": "excel.19",
+     "label": "Seleccionar fila",
+     "hint": "Shift+Espacio",
+     "icon": "ph:rows",
+     "action": {
+      "type": "keys",
+      "keys": "shift+space"
+     }
+    },
+    {
+     "id": "excel.20",
+     "label": "Ocultar filas",
+     "hint": "Ctrl+9",
+     "icon": "ph:eye-slash",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+9"
+     }
+    },
+    {
+     "id": "excel.21",
+     "label": "Ir al inicio",
+     "hint": "Ctrl+Inicio",
+     "icon": "ph:arrow-line-up-left",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+home"
+     }
+    },
+    {
+     "id": "excel.22",
+     "label": "Ir a la última celda",
+     "hint": "Ctrl+Fin",
+     "icon": "ph:arrow-line-down-right",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+end"
+     }
+    },
+    {
+     "id": "excel.23",
+     "label": "Hoja anterior",
+     "hint": "Ctrl+RePág",
+     "icon": "ph:caret-left",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+pageup"
+     }
+    },
+    {
+     "id": "excel.24",
+     "label": "Hoja siguiente",
+     "hint": "Ctrl+AvPág",
+     "icon": "ph:caret-right",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+pagedown"
+     }
+    },
+    {
+     "id": "excel.25",
+     "label": "Nueva hoja",
+     "hint": "Shift+F11",
+     "icon": "ph:plus-square",
+     "action": {
+      "type": "keys",
+      "keys": "shift+f11"
+     }
+    },
+    {
+     "id": "excel.26",
+     "label": "Recalcular",
+     "hint": "F9",
+     "icon": "ph:arrows-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "f9"
+     }
+    },
+    {
+     "id": "excel.27",
+     "label": "Deshacer",
+     "hint": "Ctrl+Z",
+     "icon": "ph:arrow-counter-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+z"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "excel.28",
+     "label": "Rehacer",
+     "hint": "Ctrl+Y",
+     "icon": "ph:arrow-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+y"
+     },
+     "color": "#a8a29e"
+    }
+   ]
+  },
+  {
+   "id": "antigravity",
+   "name": "Antigravity",
+   "icon": "ph:rocket",
+   "color": "#a78bfa",
+   "match": [
+    "antigravity*.exe"
+   ],
+   "buttons": [
+    {
+     "id": "antigravity.0",
+     "label": "Chat del agente",
+     "hint": "Ctrl+L",
+     "icon": "ph:chat-circle-dots",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+l"
+     }
+    },
+    {
+     "id": "antigravity.1",
+     "label": "Nueva conversación",
+     "hint": "Ctrl+Shift+L",
+     "icon": "ph:chat-circle-text",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+l"
+     }
+    },
+    {
+     "id": "antigravity.2",
+     "label": "Detener agente",
+     "hint": "Esc",
+     "icon": "ph:stop-circle",
+     "action": {
+      "type": "keys",
+      "keys": "esc"
+     },
+     "color": "#fb7185"
+    },
+    {
+     "id": "antigravity.3",
+     "label": "Aceptar paso",
+     "hint": "Alt+Enter",
+     "icon": "ph:check-circle",
+     "action": {
+      "type": "keys",
+      "keys": "alt+enter"
+     },
+     "color": "#34d399"
+    },
+    {
+     "id": "antigravity.4",
+     "label": "Rechazar paso",
+     "hint": "Alt+Shift+Enter",
+     "icon": "ph:x-circle",
+     "action": {
+      "type": "keys",
+      "keys": "alt+shift+enter"
+     },
+     "color": "#fb7185"
+    },
+    {
+     "id": "antigravity.5",
+     "label": "Comentar selección al agente",
+     "hint": "Ctrl+Alt+M",
+     "icon": "ph:chat-teardrop-text",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+alt+m"
+     }
+    },
+    {
+     "id": "antigravity.6",
+     "label": "Enviar salida de terminal",
+     "hint": "Ctrl+Alt+L",
+     "icon": "ph:terminal",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+alt+l"
+     }
+    },
+    {
+     "id": "antigravity.7",
+     "label": "Buscar en conversación",
+     "hint": "Ctrl+F",
+     "icon": "ph:magnifying-glass",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+f"
+     }
+    },
+    {
+     "id": "antigravity.8",
+     "label": "Comandos",
+     "hint": "Ctrl+Shift+P",
+     "icon": "ph:command",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+p"
+     }
+    },
+    {
+     "id": "antigravity.9",
+     "label": "Abrir archivo",
+     "hint": "Ctrl+P",
+     "icon": "ph:file-search",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+p"
+     }
+    },
+    {
+     "id": "antigravity.10",
+     "label": "Ir a línea",
+     "hint": "Ctrl+G",
+     "icon": "ph:list-numbers",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+g"
+     }
+    },
+    {
+     "id": "antigravity.11",
+     "label": "Terminal",
+     "hint": "Ctrl+Ñ",
+     "icon": "ph:terminal-window",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+oem_3"
+     }
+    },
+    {
+     "id": "antigravity.12",
+     "label": "Nueva terminal",
+     "hint": "Ctrl+Shift+Ñ",
+     "icon": "ph:plus-square",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+oem_3"
+     }
+    },
+    {
+     "id": "antigravity.13",
+     "label": "Barra lateral",
+     "hint": "Ctrl+B",
+     "icon": "ph:sidebar-simple",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+b"
+     }
+    },
+    {
+     "id": "antigravity.14",
+     "label": "Explorador",
+     "hint": "Ctrl+Shift+E",
+     "icon": "ph:files",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+e"
+     }
+    },
+    {
+     "id": "antigravity.15",
+     "label": "Buscar en todo",
+     "hint": "Ctrl+Shift+F",
+     "icon": "ph:magnifying-glass",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+f"
+     }
+    },
+    {
+     "id": "antigravity.16",
+     "label": "Control de código",
+     "hint": "Ctrl+Shift+G",
+     "icon": "ph:git-branch",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+g"
+     }
+    },
+    {
+     "id": "antigravity.17",
+     "label": "Extensiones",
+     "hint": "Ctrl+Shift+X",
+     "icon": "ph:puzzle-piece",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+x"
+     }
+    },
+    {
+     "id": "antigravity.18",
+     "label": "Ir a definición",
+     "hint": "F12",
+     "icon": "ph:arrow-square-out",
+     "action": {
+      "type": "keys",
+      "keys": "f12"
+     }
+    },
+    {
+     "id": "antigravity.19",
+     "label": "Renombrar símbolo",
+     "hint": "F2",
+     "icon": "ph:textbox",
+     "action": {
+      "type": "keys",
+      "keys": "f2"
+     }
+    },
+    {
+     "id": "antigravity.20",
+     "label": "Formatear documento",
+     "hint": "Shift+Alt+F",
+     "icon": "ph:magic-wand",
+     "action": {
+      "type": "keys",
+      "keys": "shift+alt+f"
+     }
+    },
+    {
+     "id": "antigravity.21",
+     "label": "Mover línea arriba",
+     "hint": "Alt+↑",
+     "icon": "ph:arrow-up",
+     "action": {
+      "type": "keys",
+      "keys": "alt+up"
+     }
+    },
+    {
+     "id": "antigravity.22",
+     "label": "Mover línea abajo",
+     "hint": "Alt+↓",
+     "icon": "ph:arrow-down",
+     "action": {
+      "type": "keys",
+      "keys": "alt+down"
+     }
+    },
+    {
+     "id": "antigravity.23",
+     "label": "Borrar línea",
+     "hint": "Ctrl+Shift+K",
+     "icon": "ph:backspace",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+k"
+     }
+    },
+    {
+     "id": "antigravity.24",
+     "label": "Depurar",
+     "hint": "F5",
+     "icon": "ph:bug",
+     "action": {
+      "type": "keys",
+      "keys": "f5"
+     }
+    },
+    {
+     "id": "antigravity.25",
+     "label": "Ejecutar sin depurar",
+     "hint": "Ctrl+F5",
+     "icon": "ph:play",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+f5"
+     }
+    },
+    {
+     "id": "antigravity.26",
+     "label": "Cerrar pestaña",
+     "hint": "Ctrl+W",
+     "icon": "ph:x",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+w"
+     }
+    },
+    {
+     "id": "antigravity.27",
+     "label": "Reabrir pestaña",
+     "hint": "Ctrl+Shift+T",
+     "icon": "ph:arrow-counter-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+shift+t"
+     }
+    },
+    {
+     "id": "antigravity.28",
+     "label": "Guardar",
+     "hint": "Ctrl+S",
+     "icon": "ph:floppy-disk",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+s"
+     },
+     "color": "#a8a29e"
+    },
+    {
+     "id": "antigravity.29",
+     "label": "Guardar todo",
+     "hint": "Ctrl+K S",
+     "icon": "ph:floppy-disk-back",
+     "action": {
+      "type": "keys",
+      "keys": [
+       "ctrl+k",
+       "s"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "id": "claude",
+   "name": "Claude Code",
+   "icon": "ph:sparkle",
+   "color": "#f59e0b",
+   "match": [
+    "claude.exe",
+    "windowsterminal.exe",
+    "antigravity*.exe",
+    "code.exe"
+   ],
+   "buttons": [
+    {
+     "id": "claude.0",
+     "label": "Aceptar / Enviar",
+     "hint": "Enter",
+     "icon": "ph:arrow-elbow-down-left",
+     "action": {
+      "type": "keys",
+      "keys": "enter"
+     }
+    },
+    {
+     "id": "claude.1",
+     "label": "Interrumpir",
+     "hint": "Esc",
+     "icon": "ph:stop-circle",
+     "action": {
+      "type": "keys",
+      "keys": "esc"
+     },
+     "color": "#fb7185"
+    },
+    {
+     "id": "claude.2",
+     "label": "Cambiar modo",
+     "hint": "Shift+Tab · plan / auto",
+     "icon": "ph:shuffle",
+     "action": {
+      "type": "keys",
+      "keys": "shift+tab"
+     }
+    },
+    {
+     "id": "claude.3",
+     "label": "Volver atrás",
+     "hint": "Esc Esc",
+     "icon": "ph:clock-counter-clockwise",
+     "action": {
+      "type": "keys",
+      "keys": [
+       "esc",
+       "esc"
+      ]
+     }
+    },
+    {
+     "id": "claude.4",
+     "label": "Mensaje anterior",
+     "hint": "↑",
+     "icon": "ph:arrow-up",
+     "action": {
+      "type": "keys",
+      "keys": "up"
+     }
+    },
+    {
+     "id": "claude.5",
+     "label": "Limpiar pantalla",
+     "hint": "Ctrl+L",
+     "icon": "ph:eraser",
+     "action": {
+      "type": "keys",
+      "keys": "ctrl+l"
+     }
+    },
+    {
+     "id": "claude.6",
+     "label": "Opción 1",
+     "hint": "Sí",
+     "icon": "ph:number-circle-one",
+     "action": {
+      "type": "keys",
+      "keys": "1"
+     }
+    },
+    {
+     "id": "claude.7",
+     "label": "Opción 2",
+     "hint": "Sí, no volver a preguntar",
+     "icon": "ph:number-circle-two",
+     "action": {
+      "type": "keys",
+      "keys": "2"
+     }
+    },
+    {
+     "id": "claude.8",
+     "label": "Opción 3",
+     "hint": "No",
+     "icon": "ph:number-circle-three",
+     "action": {
+      "type": "keys",
+      "keys": "3"
+     }
+    },
+    {
+     "id": "claude.9",
+     "label": "Continúa",
+     "hint": "Escribe «continúa»",
+     "icon": "ph:play-circle",
+     "action": {
+      "type": "text",
+      "text": "continúa",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.10",
+     "label": "/compact",
+     "hint": "Resumir contexto",
+     "icon": "ph:arrows-in",
+     "action": {
+      "type": "text",
+      "text": "/compact",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.11",
+     "label": "/clear",
+     "hint": "Conversación nueva",
+     "icon": "ph:broom",
+     "action": {
+      "type": "text",
+      "text": "/clear",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.12",
+     "label": "/model",
+     "hint": "Elegir modelo",
+     "icon": "ph:cpu",
+     "action": {
+      "type": "text",
+      "text": "/model",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.13",
+     "label": "/resume",
+     "hint": "Retomar sesión",
+     "icon": "ph:play-circle",
+     "action": {
+      "type": "text",
+      "text": "/resume",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.14",
+     "label": "/context",
+     "hint": "Uso del contexto",
+     "icon": "ph:chart-pie-slice",
+     "action": {
+      "type": "text",
+      "text": "/context",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.15",
+     "label": "/review",
+     "hint": "Revisar cambios",
+     "icon": "ph:magnifying-glass",
+     "action": {
+      "type": "text",
+      "text": "/review",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.16",
+     "label": "/init",
+     "hint": "Crear CLAUDE.md",
+     "icon": "ph:file-plus",
+     "action": {
+      "type": "text",
+      "text": "/init",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.17",
+     "label": "/memory",
+     "hint": "Editar memoria",
+     "icon": "ph:brain",
+     "action": {
+      "type": "text",
+      "text": "/memory",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.18",
+     "label": "/config",
+     "hint": "Ajustes",
+     "icon": "ph:gear-six",
+     "action": {
+      "type": "text",
+      "text": "/config",
+      "enter": true
+     }
+    },
+    {
+     "id": "claude.19",
+     "label": "/help",
+     "hint": "Ayuda",
+     "icon": "ph:question",
+     "action": {
+      "type": "text",
+      "text": "/help",
+      "enter": true
+     }
+    }
+   ],
+   "links": [
+    "claude.exe",
+    "windowsterminal.exe"
+   ]
+  },
+  {
+   "id": "obs",
+   "name": "OBS",
+   "icon": "ph:broadcast",
+   "color": "#fb7185",
+   "match": [
+    "obs64.exe"
+   ],
+   "buttons": [
+    {
+     "id": "obs.0",
+     "label": "Grabar",
+     "hint": "Iniciar / detener",
+     "icon": "ph:record",
+     "action": {
+      "type": "obs",
+      "op": "record_toggle"
+     },
+     "color": "#fb7185"
+    },
+    {
+     "id": "obs.1",
+     "label": "Pausar grabación",
+     "hint": "OBS",
+     "icon": "ph:pause",
+     "action": {
+      "type": "obs",
+      "op": "record_pause_toggle"
+     }
+    },
+    {
+     "id": "obs.2",
+     "label": "Transmitir",
+     "hint": "Iniciar / detener",
+     "icon": "ph:broadcast",
+     "action": {
+      "type": "obs",
+      "op": "stream_toggle"
+     }
+    },
+    {
+     "id": "obs.3",
+     "label": "Escena «Estudio»",
+     "hint": "Edita el nombre de la escena",
+     "icon": "ph:film-slate",
+     "action": {
+      "type": "obs",
+      "op": "scene",
+      "scene": "Estudio"
+     }
+    }
+   ]
+  }
+ ]
+}

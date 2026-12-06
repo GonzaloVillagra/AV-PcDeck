@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+pycaw>=20240316
+comtypes>=1.4
+psutil>=6.0
+websockets>=13
+httpx>=0.27
+pythonnet>=3.0
