@@ -42,7 +42,7 @@ scripts\start.ps1
 | Windows 10/11 | Todo | El servidor usa audio, teclado y sensores de Windows |
 | Python 3.11+ | Servidor | `winget install -e --id Python.Python.3.12` |
 | Android con Chrome | La app | También sirve el navegador del PC |
-| adb (platform-tools) | Conexión USB | `/setup` ofrece descargarlo de Google |
+| adb (platform-tools) | Conexión USB | El asistente ofrece descargarlo de Google |
 | Driver PawnIO | Temperatura del CPU | Opcional · `winget install -e --id namazso.PawnIO` |
 | OBS Studio 28+ | Control de OBS | Opcional · Herramientas → Ajustes del servidor WebSocket |
 
