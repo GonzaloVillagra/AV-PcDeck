@@ -4,15 +4,21 @@
 
 Convierte un teléfono o tablet Android en un panel de control para tu PC con Windows: botones tipo stream deck, mezclador de audio por app, lanzador de programas, FPS y temperaturas, OBS y clima. Funciona por cable USB o por WiFi, sin cuentas ni nube.
 
-## Instalación (con Claude Code)
+## Instalación (con tu asistente de IA)
 
-No hay instalador. Claude Code lo instala contigo desde el repositorio:
+No hay instalador: lo instala contigo cualquier asistente de IA que pueda usar la terminal en tu PC (Claude Code, Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf…). Abre el asistente en una carpeta cualquiera y pega este mensaje:
 
-1. Clona el repo: `git clone https://github.com/GonzaloVillagra/AV-PcDeck.git` y entra a la carpeta (`cd AV-PcDeck`).
-2. Abre Claude Code en esa carpeta (`claude` en la terminal o la app de escritorio).
-3. Escribe `/setup`.
+```text
+Instala AV PcDeck en este PC con Windows.
+1. Si esta carpeta no tiene el proyecto, clona https://github.com/GonzaloVillagra/AV-PcDeck.git y trabaja dentro de AV-PcDeck.
+2. Lee INSTALL.md y síguelo paso a paso.
+3. Pregúntame antes de descargar o instalar algo y antes de pedir permisos de Administrador.
+4. Háblame en español y explícame cada paso en una o dos frases.
+```
 
-Claude revisa el PC (Python, GPU, adb), te pregunta **qué teléfono o tablet usarás** y **para qué**, ajusta el perfil y activa solo lo que necesitas. Antes de descargar algo o pedir permisos de Administrador te pregunta. Para cambiar algo después, vuelve a escribir `/setup`.
+El asistente revisa el PC (Python, GPU, adb), te pregunta **qué teléfono o tablet usarás** y **para qué**, ajusta el perfil y activa solo lo que necesitas. Para cambiar algo después, pídele que siga `INSTALL.md` otra vez.
+
+**Con Claude Code** hay un atajo: clona el repo, abre Claude Code en la carpeta y escribe `/setup`.
 
 Al abrir la app por primera vez en el teléfono, este se mide solo (pantalla, RAM, núcleos) y te propone un perfil:
 - **Rendimiento**: *Ligero* (sin efectos de vidrio ni animaciones, datos cada 1 s), *Equilibrado* (0,5 s) o *Máximo* (0,35 s).
@@ -72,7 +78,7 @@ Editar desde el PC: abre `http://localhost:8080`, clic derecho en un botón para
 El servidor solo lee sensores mientras un teléfono tiene la app abierta, y más lento si no lo estás tocando.
 
 ## Archivos
-- `config/settings.json`: idioma, puerto, WiFi, funciones activas, OBS. Lo escribe `/setup`.
+- `config/settings.json`: idioma, puerto, WiFi, funciones activas, OBS. Lo escribe el asistente al instalar.
 - `config/desktops.json`, `config/apps.json`, `config/library/`: lo que creas en la app.
 - `config/devices.json`: perfiles de tus teléfonos. `logs/avpcdeck.log`: errores.
 - Arranque con Windows: `scripts\install-autostart.ps1` · quitar: `scripts\uninstall-autostart.ps1` · reiniciar: `scripts\restart-server.ps1`.
@@ -81,7 +87,7 @@ El servidor solo lee sensores mientras un teléfono tiene la app abierta, y más
 Por USB (127.0.0.1) se confía en la conexión. Por WiFi solo acepta equipos de la red local **con** el código de vinculación, que solo se entrega por USB, y bloquea a otras páginas web abiertas en el PC. Con WiFi apagado (`"host": "127.0.0.1"`) nada queda expuesto en la red. Para desvincular todos los teléfonos borra `config/pair_token.txt`.
 
 ## Contribuir
-Python (FastAPI) en `server/`, la app web (JS sin frameworks) en `web/`. Textos: la interfaz se escribe en español y `web/js/i18n.js` / `server/i18n.py` tienen el inglés. Ver [CLAUDE.md](CLAUDE.md).
+Python (FastAPI) en `server/`, la app web (JS sin frameworks) en `web/`. Textos: la interfaz se escribe en español y `web/js/i18n.js` / `server/i18n.py` tienen el inglés. Ver [AGENTS.md](AGENTS.md).
 
 ## Licencia
 MIT, ver [LICENSE](LICENSE). Componentes de terceros: [THIRD-PARTY.md](THIRD-PARTY.md).
