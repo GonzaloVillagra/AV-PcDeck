@@ -8,7 +8,7 @@ Convierte un teléfono o tablet Android en un panel de control para tu PC con Wi
 
 No hay instalador. Claude Code lo instala contigo desde el repositorio:
 
-1. Clona el repo: `git clone <url-del-repo>` y entra a la carpeta.
+1. Clona el repo: `git clone https://github.com/GonzaloVillagra/AV-PcDeck.git` y entra a la carpeta (`cd AV-PcDeck`).
 2. Abre Claude Code en esa carpeta (`claude` en la terminal o la app de escritorio).
 3. Escribe `/setup`.
 
